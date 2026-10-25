@@ -1093,8 +1093,8 @@
                 ""
             ],
             [
-                "",
-                "",
+                "set_text_terminal",
+                "You decide to leave without copying it.",
                 ""
             ]
         ]
