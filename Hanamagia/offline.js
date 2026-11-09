@@ -1,5 +1,5 @@
 ﻿{
-	"version": 1794090989,
+	"version": 1794187223,
 	"fileList": [
 		"data.js",
 		"c2runtime.js",
@@ -235,6 +235,12 @@
 		"media/stamp-click2.ogg",
 		"media/multiplier_chime.m4a",
 		"media/multiplier_chime.ogg",
+		"media/bossbattle-moderntheme.m4a",
+		"media/bossbattle-moderntheme.ogg",
+		"media/final_boss_2_clipped.m4a",
+		"media/final_boss_2_clipped.ogg",
+		"media/battle imperial.m4a",
+		"media/battle imperial.ogg",
 		"icon-16.png",
 		"icon-32.png",
 		"icon-114.png",
