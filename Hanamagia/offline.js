@@ -1,5 +1,5 @@
 ﻿{
-	"version": 1794187223,
+	"version": 1794253502,
 	"fileList": [
 		"data.js",
 		"c2runtime.js",
@@ -241,6 +241,8 @@
 		"media/final_boss_2_clipped.ogg",
 		"media/battle imperial.m4a",
 		"media/battle imperial.ogg",
+		"media/03 - lufus - infectae loop.m4a",
+		"media/03 - lufus - infectae loop.ogg",
 		"icon-16.png",
 		"icon-32.png",
 		"icon-114.png",
