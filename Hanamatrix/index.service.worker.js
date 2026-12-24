@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798078381|81556364926';
+const CACHE_VERSION = '1798087924|91099989850';
 /** @type {string} */
 const CACHE_PREFIX = 'Hanamatrix-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
